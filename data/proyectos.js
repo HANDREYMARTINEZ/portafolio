@@ -21,6 +21,153 @@
 
 const PROYECTOS = [
   {
+    slug: "grupo-jg-booking",
+    titulo: { es: "Grupo JG — Booking de artistas y producción de espectáculos", en: "Grupo JG — Artist booking and live event production" },
+    resumen: {
+      es: "Propuesta de sitio para una empresa colombiana de booking y producción de espectáculos: cartelera de artistas con ficha por artista, servicios de producción, calendario de eventos, experiencia en conciertos y cotización por WhatsApp.",
+      en: "Website proposal for a Colombian artist booking and live production company: artist roster with a profile per artist, production services, event calendar, concert track record and quotes via WhatsApp.",
+    },
+    fecha: "2026-12-16",
+    tipo: "web",
+    conIA: "Claude Code",
+    estado: { es: "Propuesta para cliente", en: "Client proposal" },
+    etiquetas: ["Astro", "Tailwind CSS", "TypeScript", "GSAP", "Vercel"],
+    resultado: {
+      es: "Propuesta publicada para presentar al cliente, con notas en cada sección sobre el material que debe enviar.",
+      en: "Proposal live to present to the client, with notes in each section on the material they need to send.",
+    },
+    cifras: [
+      { valor: "17", etiqueta: { es: "artistas en la cartelera, cada uno con su ficha", en: "artists on the roster, each with a profile" } },
+      { valor: "9", etiqueta: { es: "servicios de producción, de la tarima al catering", en: "production services, from stage to catering" } },
+      { valor: "7", etiqueta: { es: "sitios de booking y producción revisados como referencia", en: "booking and production sites reviewed as references" } },
+    ],
+    arquitectura: [
+      {
+        capa: { es: "Datos", en: "Data" },
+        nodos: [
+          { titulo: { es: "Artistas", en: "Artists" }, detalle: { es: "Tipo, género, formato del show y fotos", en: "Type, genre, show format and photos" } },
+          { titulo: { es: "Sitio", en: "Site" }, detalle: { es: "Servicios, eventos y experiencias", en: "Services, events and track record" } },
+        ],
+      },
+      {
+        capa: { es: "Sitio · Astro", en: "Site · Astro" },
+        nodos: [
+          { titulo: { es: "Cartelera", en: "Roster" }, detalle: { es: "Filtros por género y ficha de cada artista", en: "Genre filters and a profile per artist" } },
+          { titulo: { es: "Calendario", en: "Calendar" }, detalle: { es: "Detalle de cada evento y su cartelera", en: "Details and lineup for each event" } },
+          { titulo: "GSAP + Lenis", detalle: { es: "Animaciones con el scroll", en: "Scroll-driven animation" } },
+        ],
+      },
+      {
+        capa: { es: "Empresa", en: "Company" },
+        nodos: [
+          { titulo: "WhatsApp", detalle: { es: "Cotización con artista y servicio ya elegidos", en: "Quote with artist and service preselected" } },
+          { titulo: "Vercel", detalle: { es: "Publicación del sitio", en: "Site hosting" } },
+        ],
+      },
+    ],
+    imagen: "/img/grupo-jg-booking/portada.jpg",
+    demo: "https://grupo-jg-booking.vercel.app",
+    contenido: {
+      es: `<p>Propuesta de sitio web para Grupo JG, empresa colombiana que contrata artistas para ferias, fiestas y eventos privados y produce los espectáculos: tarima, pantallas, sonido, luces y logística. Es el segundo proyecto con este cliente, después de BiciFest Colombia. La desarrollé con apoyo de inteligencia artificial (Claude Code).</p>
+      <p>Es una propuesta: las fechas del calendario y algunos textos son de ejemplo. Las fotos de los artistas pertenecen a sus dueños y las del montaje son de BiciFest Colombia 2025.</p>
+
+      <h2>El problema</h2>
+      <p>El portafolio de artistas circulaba como un PDF, y los servicios de producción no tenían dónde mostrarse. Alcaldías, empresas, promotores y particulares necesitaban ver en un solo lugar a quién pueden contratar, qué incluye cada show y qué eventos vienen, y pedir una cotización sin rodeos.</p>
+
+      <h2>Qué hace</h2>
+      <ul>
+        <li><strong>Cartelera:</strong> los dos artistas principales al frente y el catálogo completo con filtros por género.</li>
+        <li><strong>Ficha de cada artista:</strong> tipo (cantante, agrupación, orquesta, DJ…), género, reseña, formato del show, Spotify y botón para cotizarlo.</li>
+        <li><strong>Producción de espectáculos:</strong> tarimas, pantallas LED, sonido, iluminación, efectos especiales, boletería, logística, catering y realización integral.</li>
+        <li><strong>Calendario de eventos</strong> con lugar, horarios, entrada, cartelera de la noche y cómo llegar.</li>
+        <li><strong>Experiencia:</strong> eventos ya realizados con fotos al pasar el cursor.</li>
+        <li><strong>Cotización por WhatsApp</strong> y sección para artistas y proveedores que quieren trabajar con la empresa.</li>
+        <li><strong>Notas de propuesta</strong> en cada sección con el tamaño, formato y color del material que el cliente debe enviar; se apagan todas con un solo cambio.</li>
+      </ul>
+
+      <h2>Cómo está hecha</h2>
+      <div data-arquitectura></div>
+      <ul>
+        <li>Antes de diseñar se revisaron siete sitios de booking y producción, y el cliente eligió sus referencias marcando lo que le gustaba de cada una.</li>
+        <li><strong>Astro y Tailwind CSS</strong>: sitio estático, rápido y listo para tener una página por artista y por evento.</li>
+        <li>Identidad oscura con el rojo y el gris del logo de Grupo JG, tipografía condensada de afiche y fotos en blanco y negro que pasan a color.</li>
+        <li>Animaciones con <strong>GSAP</strong> y desplazamiento suave con <strong>Lenis</strong>.</li>
+        <li>Publicada en <strong>Vercel</strong>.</li>
+      </ul>
+
+      <h2>Resultado</h2>
+      <ul>
+        <li>Propuesta publicada para presentar al cliente, funcionando en celular y computador.</li>
+      </ul>
+
+      <h2>Capturas</h2>
+      <div class="galeria">
+        <figure><a href="/img/grupo-jg-booking/01-inicio.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/01-inicio.jpg" alt="Portada con el artista principal" loading="lazy" /></a><figcaption>Portada con el artista principal</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/02-destacados.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/02-destacados.jpg" alt="Artista destacado" loading="lazy" /></a><figcaption>Artista destacado</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/03-cartelera.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/03-cartelera.jpg" alt="Cartelera completa con filtros" loading="lazy" /></a><figcaption>Cartelera completa con filtros</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/04-ficha.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/04-ficha.jpg" alt="Ficha de un artista" loading="lazy" /></a><figcaption>Ficha de un artista</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/05-produccion.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/05-produccion.jpg" alt="Servicios de producción" loading="lazy" /></a><figcaption>Servicios de producción</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/06-calendario.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/06-calendario.jpg" alt="Calendario con el detalle de un evento" loading="lazy" /></a><figcaption>Calendario con el detalle de un evento</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/08-cotizar.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/08-cotizar.jpg" alt="Cotización" loading="lazy" /></a><figcaption>Cotización</figcaption></figure>
+      </div>
+      <h3>En el celular</h3>
+      <div class="galeria movil">
+        <figure><a href="/img/grupo-jg-booking/20-movil-inicio.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/20-movil-inicio.jpg" alt="Portada en el celular" loading="lazy" /></a><figcaption>Portada</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/21-movil-cartelera.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/21-movil-cartelera.jpg" alt="Cartelera en el celular" loading="lazy" /></a><figcaption>Cartelera</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/22-movil-ficha.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/22-movil-ficha.jpg" alt="Ficha de artista en el celular" loading="lazy" /></a><figcaption>Ficha de artista</figcaption></figure>
+      </div>`,
+      en: `<p>Website proposal for Grupo JG, a Colombian company that books artists for fairs, festivals and private events and produces the shows: stage, screens, sound, lighting and logistics. It is the second project with this client, after BiciFest Colombia. I built it with the help of artificial intelligence (Claude Code).</p>
+      <p>This is a proposal: calendar dates and some copy are placeholders. Artist photos belong to their owners and the production photos come from BiciFest Colombia 2025.</p>
+
+      <h2>The problem</h2>
+      <p>The artist roster circulated as a PDF, and the production services had nowhere to be shown. Town halls, companies, promoters and private clients needed one place to see who they can book, what each show includes and which events are coming, and to ask for a quote without friction.</p>
+
+      <h2>What it does</h2>
+      <ul>
+        <li><strong>Roster:</strong> the two headline artists up front and the full catalog with genre filters.</li>
+        <li><strong>Artist profiles:</strong> type (singer, group, orchestra, DJ…), genre, bio, show format, Spotify and a button to request a quote.</li>
+        <li><strong>Live production:</strong> stages, LED screens, sound, lighting, special effects, ticketing, logistics, catering and full production.</li>
+        <li><strong>Event calendar</strong> with venue, times, admission, the night's lineup and directions.</li>
+        <li><strong>Track record:</strong> past events with photos on hover.</li>
+        <li><strong>Quotes via WhatsApp</strong> and a section for artists and suppliers who want to work with the company.</li>
+        <li><strong>Proposal notes</strong> in each section with the size, format and color of the material the client must send; one switch turns them all off.</li>
+      </ul>
+
+      <h2>How it's built</h2>
+      <div data-arquitectura></div>
+      <ul>
+        <li>Before designing, seven booking and production sites were reviewed, and the client chose references by marking what they liked on each one.</li>
+        <li><strong>Astro and Tailwind CSS</strong>: a fast static site, ready for a page per artist and per event.</li>
+        <li>Dark identity with the red and gray of the Grupo JG logo, condensed poster type and black-and-white photos that turn to color.</li>
+        <li>Animation with <strong>GSAP</strong> and smooth scrolling with <strong>Lenis</strong>.</li>
+        <li>Hosted on <strong>Vercel</strong>.</li>
+      </ul>
+
+      <h2>Outcome</h2>
+      <ul>
+        <li>Proposal live to present to the client, working on phones and desktops.</li>
+      </ul>
+
+      <h2>Screenshots</h2>
+      <p>The site is in Spanish.</p>
+      <div class="galeria">
+        <figure><a href="/img/grupo-jg-booking/01-inicio.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/01-inicio.jpg" alt="Home page with the headline artist" loading="lazy" /></a><figcaption>Home page with the headline artist</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/02-destacados.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/02-destacados.jpg" alt="Featured artist" loading="lazy" /></a><figcaption>Featured artist</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/03-cartelera.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/03-cartelera.jpg" alt="Full roster with filters" loading="lazy" /></a><figcaption>Full roster with filters</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/04-ficha.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/04-ficha.jpg" alt="Artist profile" loading="lazy" /></a><figcaption>Artist profile</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/05-produccion.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/05-produccion.jpg" alt="Production services" loading="lazy" /></a><figcaption>Production services</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/06-calendario.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/06-calendario.jpg" alt="Calendar with event details" loading="lazy" /></a><figcaption>Calendar with event details</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/08-cotizar.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/08-cotizar.jpg" alt="Quote request" loading="lazy" /></a><figcaption>Quote request</figcaption></figure>
+      </div>
+      <h3>On mobile</h3>
+      <div class="galeria movil">
+        <figure><a href="/img/grupo-jg-booking/20-movil-inicio.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/20-movil-inicio.jpg" alt="Home page on mobile" loading="lazy" /></a><figcaption>Home page</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/21-movil-cartelera.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/21-movil-cartelera.jpg" alt="Roster on mobile" loading="lazy" /></a><figcaption>Roster</figcaption></figure>
+        <figure><a href="/img/grupo-jg-booking/22-movil-ficha.jpg" target="_blank" rel="noopener"><img src="/img/grupo-jg-booking/22-movil-ficha.jpg" alt="Artist profile on mobile" loading="lazy" /></a><figcaption>Artist profile</figcaption></figure>
+      </div>`,
+    },
+  },
+  {
     slug: "barberia-jair",
     titulo: { es: "Jair's Barbershop — Sitio y reservas para una barbería en Nueva York", en: "Jair's Barbershop — Website and booking for a New York barbershop" },
     resumen: {
